@@ -1,0 +1,6 @@
+* Baby-2 board analog path. Documentation placeholder only.
+* Replace with the reviewed two-stage circuit and a compatible AD8031 model.
+* Required signal names: AMP1_IN_P, AMP1_IN_M, VPED, J2, J3.
+* Confirm input polarity, supply rails, feedback, load and ADC sampling network.
+* Keep the actual netlist separate and set analog_board.spice_netlist in
+* config/electronics.json once the circuit and model files are available.

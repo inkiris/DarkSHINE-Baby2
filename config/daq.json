@@ -1,0 +1,16 @@
+{
+  "controller": null,
+  "trigger_source": null,
+  "trigger_polarity": null,
+  "hold_signal": "HOLDB",
+  "trigger_to_hold_ns": null,
+  "hold_width_ns": null,
+  "shift_clock_Hz": null,
+  "mux_to_adc_delay_ns": null,
+  "channel_order_file": "calibration/channels.csv",
+  "reset_time_ns": null,
+  "timestamp_period_ns": null,
+  "fmc_pin_map_file": null,
+  "frame_format": null,
+  "byte_order": null
+}

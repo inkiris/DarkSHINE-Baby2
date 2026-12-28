@@ -1,0 +1,13 @@
+{
+  "calibration_file": "calibration/channel_calibration.csv",
+  "common_mode_method": null,
+  "common_mode_groups": null,
+  "seed_threshold_sigma": null,
+  "neighbor_threshold_sigma": null,
+  "position_estimator": null,
+  "ambiguity_policy": null,
+  "reference_plane": null,
+  "fiducial_region_um": null,
+  "matching_window_um": null,
+  "track_geometry_file": "config/planes.csv"
+}

@@ -1,0 +1,30 @@
+{
+  "det_name": "Baby2",
+  "det_model": "strip",
+  "electrodes": "strip",
+  "material": "Si",
+  "p_x": 60.0,
+  "l_x": null,
+  "l_y": null,
+  "l_z": null,
+  "read_ele_num": null,
+  "default_dimension": 2,
+  "area_factor": null,
+  "temperature": null,
+  "bias": {
+    "electrode": null,
+    "voltage": null
+  },
+  "doping": {
+    "Acceptors": null,
+    "Donors": null
+  },
+  "read_out_contact": null,
+  "mesh": {
+    "2D_mesh": {
+      "mesh_line": null,
+      "region": null,
+      "contact": null
+    }
+  }
+}

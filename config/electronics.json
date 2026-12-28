@@ -1,0 +1,43 @@
+{
+  "board_revision": null,
+  "fanin": {
+    "bonding_file": "calibration/bonding.csv",
+    "input_capacitance_file": null,
+    "crosstalk_file": null
+  },
+  "asic": {
+    "model": "IDE1140",
+    "chip_count": 3,
+    "channels_per_chip": 64,
+    "shaping_time_us": null,
+    "response_file": null,
+    "output_to_differential_V_per_fC": null,
+    "input_polarity": null,
+    "noise_model": null,
+    "hold_droop_V_per_us": null,
+    "common_mode_noise_rms_V": null
+  },
+  "analog_board": {
+    "op_amp": "AD8031",
+    "nominal_j2_differential_gain_abs": 3.83,
+    "nominal_j3_gain_from_j2": -1.82,
+    "nominal_j3_gain_from_vped": 2.82,
+    "differential_input_order": null,
+    "vped_V": null,
+    "spice_netlist": null,
+    "settling_time_ns": null,
+    "output_noise_rms_V": null
+  },
+  "adc": {
+    "model": null,
+    "bits": 14,
+    "nominal_rate_MSps": 2.5,
+    "actual_rate_MSps": null,
+    "input_mode": null,
+    "input_min_V": null,
+    "input_max_V": null,
+    "encoding": null,
+    "reference_V": null,
+    "acquisition_time_ns": null
+  }
+}

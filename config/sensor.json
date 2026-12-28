@@ -1,0 +1,18 @@
+{
+  "sensor_id": null,
+  "implant_width_um": null,
+  "implant_type": null,
+  "bulk_type": null,
+  "bulk_resistivity_ohm_cm": null,
+  "depletion_voltage_abs_V": null,
+  "coupling_type": null,
+  "bias_resistance_ohm": null,
+  "coupling_capacitance_pF": null,
+  "interstrip_capacitance_pF": null,
+  "backplane_capacitance_per_strip_pF": null,
+  "leakage_current_per_strip_nA": null,
+  "irradiation_status": null,
+  "guard_and_inactive_regions": null,
+  "iv_file": null,
+  "cv_file": null
+}

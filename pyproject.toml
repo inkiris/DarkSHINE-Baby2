@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darkshine-baby2"
+version = "0.1.0.dev0"
+description = "Baby-2 silicon microstrip detector and 192-channel readout interfaces for RASER 6"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+include = ["baby2", "baby2.*"]
